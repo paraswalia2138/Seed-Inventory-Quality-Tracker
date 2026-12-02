@@ -1,0 +1,16 @@
+SEED INVENTORY QUALITY REPORT
+Generated on: 2026-12-02
+
+ALL SEED BATCHES
+Batch No. | Variety | Purchase Date | Quantity | Germination | Quality
+B101 | Wheat | 2026-12-02 | 170 | 95.0% | Good
+B102 | Rice | 2026-12-02 | 120 | 75.0% | Needs Review
+B103 | Maize | 2026-12-02 | 40 | 60.0% | Needs Review
+
+LOW-STOCK BATCHES (below 50)
+B103 - Maize : 40
+
+QUALITY RANKING
+B101 - Wheat - 95.0% - Good
+B102 - Rice - 75.0% - Needs Review
+B103 - Maize - 60.0% - Needs Review
